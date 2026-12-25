@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 98. GV des Jodlerklub Echo vom Mythen, Schwyz
+title: alt 98. GV des Jodlerklub Echo vom Mythen, Schwyz
 description:
 author:
 featured: false
